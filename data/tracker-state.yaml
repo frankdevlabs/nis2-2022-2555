@@ -1,5 +1,5 @@
 # Tracker state — auto-maintained by the daily tracker routine. Do not edit by hand.
-last_run: 2026-12-31T20:15:00Z
+last_run: 2026-12-31T20:20:26Z
 sources:
   T1-01:
     seen_refs:
@@ -26,13 +26,13 @@ sources:
       - "52025PC0837"
       - "52026IP0022"
       - "52026PC0013"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-02:
     seen_refs:
       - "62026CN1076"
       - "62026CN1080"
       - "62026CN1089"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-03:
     seen_refs:
       - "COM(2026)0013"
@@ -47,18 +47,18 @@ sources:
       - "event:24/09/2026 Amendments tabled in committee"
       - "event:13/10/2026 Committee opinion IMCO"
       - "forecast:08/03/2027 Indicative plenary sitting date"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-04:
     seen_refs:
       - "PE796.471v01-00"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-05:
     seen_refs:
       - "stage:ISC_WORKFLOW"
       - "pub:26394:INIT_PLANNED:2026/10/28 17:17:52:None"
       - "pub:26812:REG_IMPL_DRAFT:2026/11/24 17:51:00:2026/12/22 23:59:59"
       - "pub:26396:REG_IMPL:None:None"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-06:
     seen_refs:
       - "COM(2025)0837"
@@ -76,10 +76,10 @@ sources:
       - "PE791.873"
       - "PE791.874"
       - "PE791.883"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-07:
-    last_seen_hash: "sha256:229b4621bb07a2a3c11613dc2b5386a0f1c4f06a8f542462b80ce63cb0b6c5af"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_hash: "sha256:60a88f41e854c30cc0a5f639cc9de91107653918427fdbea41cf33f845ce4986"
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-08:
     seen_refs:
       - "https://ec.europa.eu/newsroom/ECCC/redirection/document/97124"
@@ -120,11 +120,11 @@ sources:
       - "https://digital-strategy.ec.europa.eu/en/library/nis-cooperation-group-meetings-agendas"
       - "https://digital-strategy.ec.europa.eu/en/library/report-cybersecurity-and-resiliency-eu-communications-infrastructures-and-networks"
       - "https://digital-strategy.ec.europa.eu/en/library/report-cybersecurity-open-ran"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-09:
     seen_refs:
       - "/publications/nis2-technical-implementation-guidance"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-10:
     seen_refs:
       - "ah-tk-20252026-2725"
@@ -208,6 +208,7 @@ sources:
       - "kst-1287858"
       - "kst-21109"
       - "kst-21109-279"
+      - "kst-21109-BU"
       - "kst-21501-28-309"
       - "kst-21501-33-1258"
       - "kst-22112-4408"
@@ -218,12 +219,14 @@ sources:
       - "kst-26643-1547"
       - "kst-26643-1562"
       - "kst-26643-1579"
+      - "kst-26643-R"
       - "kst-29023-725"
       - "kst-29911-503"
       - "kst-29924-296"
       - "kst-30821-341"
       - "kst-31066"
       - "kst-31066-1553"
+      - "kst-31066-AV"
       - "kst-31409-510"
       - "kst-31532-310"
       - "kst-31532-312"
@@ -231,11 +234,28 @@ sources:
       - "kst-36764-31"
       - "kst-36764-34"
       - "kst-36875"
+      - "kst-36875-A"
+      - "kst-36875-B"
       - "kst-36942-6"
       - "kst-36945"
+      - "kst-36945-VII-18"
       - "kst-36970-5"
       - "kst-37020"
       - "kst-37020-2"
+      - "kst-37020-IX-2"
+      - "kst-37020-J-2"
+      - "kst-37020-VI-2"
+      - "kst-37020-VII-18"
+      - "kst-37020-VII-2"
+      - "kst-37020-VIII-2"
+      - "kst-37020-XII-2"
+      - "kst-37020-XIII-2"
+      - "kst-37020-XIII-9"
+      - "kst-37020-XIV-2"
+      - "kst-37020-XV-2"
+      - "kst-37020-XVI-2"
+      - "kst-37020-XX-2"
+      - "kst-37020-XXIII-2"
       - "stcrt-2026-22078"
       - "stcrt-2026-22079"
       - "stcrt-2026-22081"
@@ -263,10 +283,70 @@ sources:
       - "stcrt-2026-42163"
       - "stcrt-2026-45681"
       - "stcrt-2026-46382"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-11:
-    seen_refs: []
-    last_seen_at: 2026-12-31T20:15:00Z
+    seen_refs:
+      - "https://www.ncsc.nl/alerts/actief-misbruik-van-kwetsbaarheid-in-drupal-core-update-direct"
+      - "https://www.ncsc.nl/alerts/casus-microsoft-net-framework-nemesiis"
+      - "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-citrix-netscaler-adc-en-gateway"
+      - "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheden-in-oracle-database-server"
+      - "https://www.ncsc.nl/alerts/ernstige-kwetsbaarheid-in-cisco-secure-email-gateway-actief-misbruikt"
+      - "https://www.ncsc.nl/alerts/kritieke-kwetsbaarheden-in-adobe-experience-manager"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-acrobat-reader-installeer-de-updates"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-campaign-classic-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-adobe-dreamweaver-desktop-installeer-updates-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-android-componenten-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-ios-en-ipados-actief-misbruik-gemeld-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-apple-macos-producten-en-safari"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-atlassian-producten-installeer-de-updates"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-cisco-secure-firewall-asa-en-ftd-vpn-webservers"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-core-update-direct"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-drupal-webform-en-andere-modules"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-f5-networks-nginx-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-halopsa-software-voor-it-dienstverleners-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-ibm-security-verify-access-en-verify-identity-access-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-microsoft-windows-admin-center-en-dfs-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-mitel-micollab-met-actief-misbruik"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-pan-os-van-palo-alto-networks-neem-maatregelen"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-papercut-mf-en-ng-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-solarwinds-web-help-desk-update-aanbevolen"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-teamviewer-remote-tensor-en-one-clients-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-veeam-backup-replication-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-vmware-workstation-fusion-en-vcenter"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheden-in-zimbra-collaboration-suite-update-snel"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-barracuda-email-security-gateway-met-actief-misbruik"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-f5-networks-big-ip-access-policy-manager-actief-misbruikt"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-ibm-aspera-faspex-50x-met-hoog-risico-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-joomla-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-exchange-server-outlook-on-the-web-voer-snel-mitigerende"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-microsoft-iis-met-actief-misbruik-update-nu"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-nodejs-json-parser-met-risico-op-misbruik"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-oracle-java-compiler-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-otrs-survey-endpoint-update-nodig"
+      - "https://www.ncsc.nl/alerts/kwetsbaarheid-in-sonicwall-sma-1000-series-met-risico-op-misbruik"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-adobe-coldfusion-update-aanbevolen"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-geoserver-met-hoog-risico-installeer-de-updates"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-gitlab-enterprise-edition"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-google-android-componenten"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-joomla-core-en-componenten-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-linux-kernel-update-aanbevolen"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-mitel-micollab-update-nu"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-php-82-tm-86-met-risico-op-misbruik"
+      - "https://www.ncsc.nl/alerts/meerdere-kwetsbaarheden-in-sap-producten-update-zo-snel-mogelijk"
+      - "https://www.ncsc.nl/expertblogs/kwetsbaarheden-in-2026-meer-cves-maar-wat-vertellen-de-cijfers-ons"
+      - "https://www.ncsc.nl/interviews/goede-cyberhygiene-is-voor-elke-ondernemer-belangrijk"
+      - "https://www.ncsc.nl/nieuws/ai-gebruik-door-bedrijven-ruim-verdubbeld"
+      - "https://www.ncsc.nl/nieuws/ai-gestuurde-frameworks-versnellen-en-vergroten-digitale-aanvallen"
+      - "https://www.ncsc.nl/nieuws/cybercriminelen-werken-door-tijdens-de-feestdagen-zo-sluit-je-het-jaar-digitaal-veilig-af"
+      - "https://www.ncsc.nl/nieuws/cyberdreiging-voor-nederlandse-financiele-sector"
+      - "https://www.ncsc.nl/nieuws/ga-aan-de-slag-met-de-migratie-naar-post-quantumcryptografie"
+      - "https://www.ncsc.nl/nieuws/hoge-druk-op-incidentresponscapaciteit-door-ai"
+      - "https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken"
+      - "https://www.ncsc.nl/nieuws/ncsc-flash-reports-cyberinformatie-nu-breed-beschikbaar"
+      - "https://www.ncsc.nl/nieuws/waarschuwing-oplichters-gebruiken-nagemaakte-ncsc-website"
+      - "https://www.ncsc.nl/nieuws/webinar-terugkijken-recente-aanvallen-met-ai-lessons-learned-en-wat-te-doen"
+      - "https://www.ncsc.nl/ondernemersverhalen/cybercriminelen-misbruiken-ticketstraat-van-gogh-museum"
+    last_seen_at: 2026-12-31T20:20:26Z
   T1-12:
     seen_refs:
       - "/onderwerpen/digitale-weerbaarheid/cyberbeveiligingswet"
@@ -285,7 +365,7 @@ sources:
       - "/actueel/nieuws/2026/07/07/cbw-en-wwke-van-kracht-vanaf-augustus"
       - "/actueel/nieuws/2026/08/15/de-cyberbeveiligingswet-treedt-in-werking"
       - "/actueel/nieuws/2026/09/11/webinar-toezicht-cbw"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T2-01:
     seen_refs:
       - "https://www.digitaleoverheid.nl/nieuws/3-nieuwe-hulpmiddelen-voor-gemeenten/"
@@ -300,7 +380,7 @@ sources:
       - "https://www.digitaleoverheid.nl/nieuws/onderzoek-naar-taalmodellen-binnen-de-omgevingschat/"
       - "https://www.digitaleoverheid.nl/nieuws/overheden-sluiten-deals-onder-nds-vlag/"
       - "https://www.digitaleoverheid.nl/nieuws/zuid-holland-deelt-digitale-ontwikkelingen-via-monitor/"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
   T2-02:
     seen_refs:
       - "https://www.eunews.it/en/2025/04/17/disinflation-process-well-underway-ecb-cuts-interest-rates-by-another-0-25-percent/"
@@ -310,4 +390,4 @@ sources:
       - "https://www.eunews.it/en/2025/11/19/eu-simplification-efforts-now-reach-the-artificial-intelligence-act-the-only-one-of-its-kind-globally/"
       - "https://www.eunews.it/en/2026/07/07/the-eu-adopts-an-action-plan-on-ai-risks-and-cyber-threats-virkunnen-we-must-keep-pace/"
       - "https://www.eunews.it/en/2026/11/10/european-cybersecurity-is-improving-but-gaps-remain-in-coordination-and-crisis-management/"
-    last_seen_at: 2026-12-31T20:15:00Z
+    last_seen_at: 2026-12-31T20:20:26Z
