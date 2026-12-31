@@ -188,10 +188,10 @@ watchlist:
       tier: T1
       kind: institutional
       label: "NCSC — news"
-      url: "https://www.ncsc.nl/actueel"
+      url: "https://feeds.ncsc.nl/nieuws.rss"
       affects: [docs/netherlands.md, TIMELINE.md]
       notes: >-
-        Only items on the Cyberbeveiligingswet: registration figures, the reporting desk, guidance. Security advisories are noise. Detection per link.
+        Only items on the Cyberbeveiligingswet: registration figures, the reporting desk, guidance. Alerts are noise. Detection per link. The news page itself is built in the browser and has no links in its HTML, so the RSS feed is used.
     T1-12:
       tier: T1
       kind: institutional

@@ -36,6 +36,8 @@ Text: [Article 4(1)](../../extracts/adopted/DIR-2022-2555_general-provisions-art
 | Competent authority | Minister of Finance, for banking and financial market infrastructure | [Article 15(1) Cbw](../../extracts/transposition-nl/STB-2026-187_cyberbeveiligingswet.md#artikel-15-1) |
 | Cooperation | NIS2 and DORA supervisors exchange the information they need | [Article 57(1) Cbw](../../extracts/transposition-nl/STB-2026-187_cyberbeveiligingswet.md#artikel-57-1) |
 
+The NCSC repeated the extra reporting duty on [29 December 2026](https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken), during disruptions at several Dutch banks: banks that also fall under the Cyberbeveiligingswet must report serious ICT incidents to DNB **and** to the NCSC.
+
 **Registration.** The act switches off three duties for these firms; registration ([Article 44](../../extracts/transposition-nl/STB-2026-187_cyberbeveiligingswet.md#artikel-44-1)) is not among them. We found no text of the Ministry of Finance, DNB or the AFM that says how banks should deal with this.
 
 **Group companies.** A subsidiary that provides ICT services to group companies can be a managed service provider in its own right. Then the Cyberbeveiligingswet applies to that subsidiary in full, unless DORA covers it too.
@@ -51,6 +53,7 @@ In force. DORA applies since 17 January 2025, the Dutch act since 15 August 2026
 
 ## History
 
+- **2026-12-29:** the NCSC points banks to the double report — [news](https://www.ncsc.nl/nieuws/in-het-nieuws-verstoring-digitale-diensten-nederlandse-banken).
 - **2026-08-15:** the Dutch act and decree enter into force, with the extra copy of DORA reports.
 - **2025-01-17:** DORA applies.
 - **2023-09-18:** Commission guidelines on Article 4 published in the Official Journal.

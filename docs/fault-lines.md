@@ -14,7 +14,7 @@ Disputes on NIS2 that are still open. Settled points are in [`TIMELINE.md`](../T
 <a id="entry-point"></a>
 ## One EU entry point or national ones?
 
-The Commission wants companies to report once, to a desk run by ENISA ([text](../extracts/proposals/COM-2025-837_omnibus-art6.md)). The Council wants national desks, with an ENISA website that only shows the way and receives no reports ([text](../extracts/proposals/ST-14756-2026_omnibus-art6.md#article-23a-information-point)). In the NIS2 amendment the rapporteur follows the Commission ([amendment 13](../extracts/parliament/ITRE-PR-792221_draft-report.md#amendment-13)). **Why it matters:** it decides where a company sends its report and who can see it.
+The Commission wants companies to report once, to a desk run by ENISA ([text](../extracts/proposals/COM-2025-837_omnibus-art6.md)). The Council wants national desks, with an ENISA website that only shows the way and receives no reports ([text](../extracts/proposals/ST-14756-2026_omnibus-art6.md#article-23a-information-point)). In the NIS2 amendment the rapporteur follows the Commission ([amendment 13](../extracts/parliament/ITRE-PR-792221_draft-report.md#amendment-13)). **Why it matters:** it decides where a company sends its report. In the Commission text ENISA runs the desk but may not read the reports, unless another act says so.
 
 <a id="extras"></a>
 ## May countries ask for more?

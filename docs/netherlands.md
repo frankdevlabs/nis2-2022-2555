@@ -47,7 +47,7 @@ The act names ministers ([Article 15(1) Cbw](../extracts/transposition-nl/STB-20
 
 The Minister of Justice and Security coordinates. The supervisors work together under a [protocol](https://zoek.officielebekendmakingen.nl/stcrt-2026-46382.html), renewed on 24 December 2026 to add the nuclear regulator ANVS.
 
-**Incident response teams.** The NCSC, for the Minister of Justice and Security, unless another team is named ([Article 2 Cbb](../extracts/transposition-nl/STB-2026-189_cyberbeveiligingsbesluit.md#artikel-2)): Z-CERT for [health](../extracts/transposition-nl/STCRT-2026-35238_wijziging-regeling-zorg.md), CERT-WM for the [water authorities](../extracts/transposition-nl/STCRT-2026-24093_regeling-ienw.md). Requirements for these teams: [regulation](../extracts/transposition-nl/STCRT-2026-26021_regeling-csirts.md).
+**Incident response teams.** The NCSC, also for [municipalities](https://www.ncsc.nl/nieuws/het-ncsc-blijft-csirt-voor-gemeenten), for the Minister of Justice and Security, unless another team is named ([Article 2 Cbb](../extracts/transposition-nl/STB-2026-189_cyberbeveiligingsbesluit.md#artikel-2)): Z-CERT for [health](../extracts/transposition-nl/STCRT-2026-35238_wijziging-regeling-zorg.md), CERT-WM for the [water authorities](../extracts/transposition-nl/STCRT-2026-24093_regeling-ienw.md). Requirements for these teams: [regulation](../extracts/transposition-nl/STCRT-2026-26021_regeling-csirts.md).
 
 <a id="registration"></a>
 ## Registration
@@ -74,8 +74,8 @@ Each ministry sets the thresholds for its sectors ([Article 23(1) Cbb](../extrac
 |---|---|---|
 | [Infrastructure and water](../extracts/transposition-nl/STCRT-2026-24093_regeling-ienw.md), Stcrt. 2026, 24093 | 13 July 2026 | ISO 27001; for water authorities the government standard BIO2 |
 | [Energy](../extracts/transposition-nl/STCRT-2026-22078_regeling-energie.md), Stcrt. 2026, 22078 | 15 July 2026 | Measures and thresholds for electricity, gas, oil, heat and hydrogen |
-| [Economic Affairs](../extracts/transposition-nl/STCRT-2026-25627_regeling-ezk.md), Stcrt. 2026, 25627 | 21 July 2026 | Thresholds for telecom and other digital sectors |
-| [Food](../extracts/transposition-nl/STCRT-2026-25478_regeling-lvvn.md), Stcrt. 2026, 25478 | 23 July 2026 | Thresholds for food companies |
+| [Economic Affairs](../extracts/transposition-nl/STCRT-2026-25627_regeling-ezk.md), Stcrt. 2026, 25627 | 21 July 2026 | Measures and thresholds for telecom, space, post, manufacturing and research |
+| [Food](../extracts/transposition-nl/STCRT-2026-25478_regeling-lvvn.md), Stcrt. 2026, 25478 | 23 July 2026 | Measures and thresholds for food companies |
 | [Government](../extracts/transposition-nl/STCRT-2026-27679_regeling-overheid.md), Stcrt. 2026, 27679 | 5 August 2026 | ISO 27001 and 27002, BIO2; thresholds such as a four-hour outage |
 | [Health](../extracts/transposition-nl/STCRT-2026-28763_regeling-zorg.md), Stcrt. 2026, 28763 | 14 August 2026 | Builds on NEN 7510; [changed](../extracts/transposition-nl/STCRT-2026-35238_wijziging-regeling-zorg.md) on 5 October 2026 to name Z-CERT |
 
