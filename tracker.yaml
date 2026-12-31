@@ -1,0 +1,219 @@
+# ============================================================================
+# tracker.yaml — the SINGLE source of truth for this tracker's file identity.
+#
+# This is the one place that says *which* EU file this repo follows. Everything
+# else (CLAUDE.md, README.md, STATUS.md, the skills' scope checks) reads from here.
+#
+# This tracker follows file 2020/0359 (COD) — the NIS2 directive, adopted as
+# Directive (EU) 2022/2555 — its implementation, the Dutch act and the pending
+# amendment 2026/0012 (COD).
+# The daily routine's prompt (~/law-tracker/prompt-nis2.md) mirrors the watchlist
+# below: change both together.
+# ============================================================================
+
+# --- Identity ---------------------------------------------------------------
+file_id: "2020/0359 (COD)"                # interinstitutional file number + procedure type
+short_name: "NIS2 directive"
+strand: "cybersecurity of organisations in 18 sectors — security measures, board responsibility, incident reporting, registration, supervision"
+
+# The adopted act. The repo follows its implementation (post-adoption profile).
+adopted:
+  id: "Directive (EU) 2022/2555"
+  date: "2022-12-14"                      # published OJ L 333, 27 December 2022
+  in_force: "2023-01-16"
+  applies: "2024-10-18"                   # national rules; transposition due 17 October 2024
+  eli: "http://data.europa.eu/eli/dir/2022/2555/oj"
+
+proposal:
+  id: "COM(2020) 823"                     # Commission proposal id (without "final")
+  date: "2020-12-16"                      # ISO
+  celex: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52020PC0823"
+  oeil: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2020/0359(COD)"
+
+# The pending proposal that amends the directive. In scope in full.
+amending_file:
+  file_id: "2026/0012 (COD)"
+  id: "COM(2026) 13"
+  date: "2026-01-20"
+  oeil: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)"
+
+# The Dutch transposition. In scope in full.
+transposition_nl:
+  act: "Cyberbeveiligingswet, Stb. 2026, 187"
+  decree: "Cyberbeveiligingsbesluit, Stb. 2026, 189"
+  bill: "36764"
+  in_force: "2026-08-15"
+
+# Files that are easy to confuse with this one and must NOT be tracked here.
+# Drives the scope-guard text in CLAUDE.md/README and the skills' scope rule.
+keep_apart:
+  - file_id: "2025/0360 (COD)"
+    note: "Digital omnibus (data, privacy, cyber), COM(2025) 837 — tracked in the sibling repo digital-omnibus-2025-0360. In scope here ONLY for its Article 6, which amends Articles 23 and 30 NIS2"
+  - file_id: "2026/0011 (COD)"
+    note: "Cybersecurity Act 2, COM(2026) 11 — proposed on the same day as 2026/0012 and often handled together; not tracked in this family"
+  - file_id: "2022/0272 (COD)"
+    note: "Cyber Resilience Act, Regulation (EU) 2024/2847 — security of products; tracked in the sibling repo cra-2024-2847"
+  - file_id: "2020/0266 (COD)"
+    note: "DORA, Regulation (EU) 2022/2554 — the special law for financial entities; tracked in the sibling repo dora-2022-2554. In scope here ONLY for how it replaces NIS2 duties"
+  - file_id: "Directive (EU) 2022/2557 and Wet weerbaarheid kritieke entiteiten (NL, bill 36765)"
+    note: "Critical entities resilience (CER) — not tracked here"
+  - file_id: "Directive (EU) 2016/1148 and Wbni (NL)"
+    note: "NIS1 and the Dutch act that transposed it — repealed; for comparison only"
+
+legal_bases: ["Article 114 TFEU"]
+
+# The act itself and the acts adopted under it.
+instruments:
+  - { name: "NIS2 directive", celex: "2022/2555" }
+  - { name: "Implementing Regulation: security measures and significant incidents for digital providers", celex: "2024/2690" }
+
+# The operative-text file set under extracts/. The adopted act is split by
+# subject: DIR-2022-2555_<slice>.md in extracts/adopted/.
+extract_slices:
+  - general-provisions-art1-6              # Chapter I — subject matter, scope, essential and important, sector laws, definitions
+  - national-frameworks-art7-13            # Chapter II — strategies, authorities, CSIRTs, vulnerability disclosure
+  - eu-cooperation-art14-19                # Chapter III — Cooperation Group, CSIRTs network, EU-CyCLONe, peer reviews
+  - risk-management-reporting-art20-25     # Chapter IV — board, measures, supply chain, incident reporting, certification
+  - jurisdiction-registration-art26-28     # Chapter V — jurisdiction, registry, domain name data
+  - information-sharing-art29-30           # Chapter VI — information sharing, voluntary notification
+  - supervision-enforcement-art31-37       # Chapter VII — supervision, fines, mutual assistance
+  - final-provisions-art38-46              # Chapters VIII and IX — delegated acts, review, transposition, repeal
+  - recitals                               # all 144 recitals
+  - annexes                                # sectors of high criticality, other critical sectors, correlation table
+  - corrigenda                             # corrections published in the Official Journal
+
+# The negotiation on NIS2 itself is closed. These are the actors on 2026/0012.
+co_legislators:
+  council:
+    config: "Transport, Telecommunications and Energy (Telecom)"
+  parliament:
+    committees_responsible: ["ITRE"]
+    committees_opinion: ["IMCO"]
+
+advisory_bodies: ["EESC", "CoR"]
+
+# ============================================================================
+# Watchlist — the sources the daily tracker monitors. Consumed by
+# .claude/skills/resolve-tracker-issue (tracker_issues.py joins each flagged
+# source to its `affects` surfaces). IDs are stable: never reuse a retired one.
+# ============================================================================
+watchlist:
+  sources:
+    # --- Tier 1: institutional ---------------------------------------------
+    T1-01:
+      tier: T1
+      kind: institutional
+      label: "EU law database (Cellar) — every act that is based on, amends, corrects or consolidates NIS2"
+      url: "https://publications.europa.eu/webapi/rdf/sparql?format=text%2Fcsv&query=PREFIX%20cdm%3A%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fontology%2Fcdm%23%3E%20SELECT%20DISTINCT%20%3Fc%20%3Fd%20%3Fp%20WHERE%20%7B%20%3Ft%20owl%3AsameAs%20%3Chttp%3A%2F%2Fpublications.europa.eu%2Fresource%2Fcelex%2F32022L2555%3E%20.%20VALUES%20%3Fp%20%7B%20cdm%3Aresource_legal_based_on_resource_legal%20cdm%3Aresource_legal_proposes_to_amend_resource_legal%20cdm%3Aresource_legal_amends_resource_legal%20cdm%3Aresource_legal_corrects_resource_legal%20cdm%3Aact_consolidated_consolidates_resource_legal%20%7D%20%3Fw%20%3Fp%20%3Ft%20.%20%3Fw%20cdm%3Aresource_legal_id_celex%20%3Fc%20.%20OPTIONAL%7B%3Fw%20cdm%3Awork_date_document%20%3Fd%7D.%20%7D%20ORDER%20BY%20%3Fc"
+      affects: [extracts/implementation/, extracts/adopted/, extracts/proposals/, docs/pipeline.md, docs/what-changed.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        HIGHEST PRIORITY. SPARQL query on 32022L2555; returns a CSV with CELEX number, date and relation. Detection is per CELEX number: compare with seen_refs. A new implementing or delegated act, a corrigendum, a consolidated version or a proposal that amends NIS2 shows here. 52023IP0426, 52023IP0435, 52024IP0028, 52025IP0091 and 52026IP0022 are resolutions of Parliament and are noise.
+    T1-02:
+      tier: T1
+      kind: institutional
+      label: "EU law database (Cellar) — court cases on NIS2"
+      url: "https://publications.europa.eu/webapi/rdf/sparql?format=text%2Fcsv&query=PREFIX%20cdm%3A%20%3Chttp%3A//publications.europa.eu/ontology/cdm%23%3E%20SELECT%20DISTINCT%20%3Fc%20%3Fp%20WHERE%20%7B%20%3Ft%20owl%3AsameAs%20%3Chttp%3A//publications.europa.eu/resource/celex/32022L2555%3E%20.%20%3Fw%20%3Fp%20%3Ft%20.%20%3Fw%20cdm%3Aresource_legal_id_celex%20%3Fc%20.%20FILTER%28STRSTARTS%28STR%28%3Fc%29%2C%226%22%29%29%20%7D%20ORDER%20BY%20%3Fc"
+      affects: [extracts/implementation/CJEU-2026_non-transposition-actions.md, docs/pipeline.md, docs/netherlands.md, docs/fault-lines.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        SPARQL query for CELEX numbers in sector 6 that refer to 32022L2555. Three actions in the baseline: 62026CN1076 (Ireland), 62026CN1080 (Spain), 62026CN1089 (France). A case against the Netherlands, a judgment, an order or a removal from the register is a hit with priority.
+    T1-03:
+      tier: T1
+      kind: institutional
+      label: "OEIL — Parliament procedure file 2026/0012(COD), NIS2 amendment"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)"
+      document_id: COM-2026-13
+      affects: [docs/provisions/pending-amendment-2026-0012.md, docs/institutional-positions.md, extracts/parliament/, STATUS.md, TIMELINE.md]
+      notes: >-
+        The main pending file. Key events, documents gateway and forecasts (indicative plenary date 8 March 2027). Detection per event or document. Its twin 2026/0011 has its own procedure file and is out of scope.
+    T1-04:
+      tier: T1
+      kind: institutional
+      label: "EP ITRE committee — latest documents on the NIS2 amendment"
+      url: "https://www.europarl.europa.eu/committees/en/documents/latest-documents?committeeMnemoCode=ITRE"
+      document_id: COM-2026-13
+      affects: [extracts/parliament/, docs/provisions/pending-amendment-2026-0012.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Use lib/ep_committee_docs.py, detection per PE number. ITRE also handles 2026/0011 (Cybersecurity Act 2): check the procedure number on the cover.
+    T1-05:
+      tier: T1
+      kind: institutional
+      label: "Commission — initiative 19595, forms for incident reports"
+      url: "https://ec.europa.eu/info/law/better-regulation/brpapi/groupInitiatives/19595"
+      document_id: IR-DRAFT-2026
+      affects: [docs/provisions/incident-reporting.md, docs/pipeline.md, extracts/implementation/, STATUS.md, TIMELINE.md]
+      notes: >-
+        JSON of the initiative on Have your say. The hit to wait for: stage ADOPTED or a new publication. The number of responses is noise. The feedback contains names of private persons: never copy them.
+    T1-06:
+      tier: T1
+      kind: institutional
+      label: "OEIL — Parliament procedure file 2025/0360(COD), digital omnibus"
+      url: "https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2025/0360(COD)"
+      document_id: ST-14756-2026
+      affects: [docs/provisions/incident-reporting.md, extracts/proposals/, STATUS.md, TIMELINE.md]
+      notes: >-
+        ONLY for Article 6, which changes Articles 23 and 30 NIS2. The question that matters: EU or national entry points? Steps of the omnibus itself belong in its own tracker.
+    T1-07:
+      tier: T1
+      kind: institutional
+      label: "Commission — state of play of transposition"
+      url: "https://digital-strategy.ec.europa.eu/en/policies/nis-transposition"
+      affects: [docs/netherlands.md, docs/pipeline.md, STATUS.md, TIMELINE.md]
+      notes: >-
+        Page text on formal notices, reasoned opinions and referrals. A new step, or a sentence on the Netherlands, is a hit.
+    T1-08:
+      tier: T1
+      kind: institutional
+      label: "Commission — NIS Cooperation Group"
+      url: "https://digital-strategy.ec.europa.eu/en/policies/nis-cooperation-group"
+      affects: [docs/provisions/authorities-cooperation.md, docs/pipeline.md, TIMELINE.md]
+      notes: >-
+        Publications of the Cooperation Group. Detection per document link.
+    T1-09:
+      tier: T1
+      kind: institutional
+      label: "ENISA — publications"
+      url: "https://www.enisa.europa.eu/publications"
+      affects: [docs/pipeline.md, docs/provisions/risk-management.md, TIMELINE.md]
+      notes: >-
+        Only guidance or reports on NIS2: technical guidance on 2024/2690, incident forms, the report on the state of cybersecurity, supply chain. Detection per link.
+    T1-10:
+      tier: T1
+      kind: institutional
+      label: "Officiële bekendmakingen — Staatsblad, Staatscourant and parliamentary papers with 'Cyberbeveiligingswet'"
+      url: "https://zoek.officielebekendmakingen.nl/rss?q=(c.product-area==%22officielepublicaties%22)and(((w.publicatienaam==%22Staatsblad%22)or(w.publicatienaam==%22Staatscourant%22)or(w.publicatienaam==%22Kamerstuk%22)or(w.publicatienaam==%22Kamervragen+(Aanhangsel)%22)))and(cql.textAndIndexes=%22cyberbeveiligingswet%22)&svel=Publicatiedatum&svol=Aflopend"
+      affects: [docs/netherlands.md, extracts/transposition-nl/, STATUS.md, TIMELINE.md]
+      notes: >-
+        Full-text query, newest first, without municipal publications. Many hits mention the act in passing; open the document before filing it. Priority: ministerial rules, designations of supervisors, incident teams or universities, changes of the act.
+    T1-11:
+      tier: T1
+      kind: institutional
+      label: "NCSC — news"
+      url: "https://www.ncsc.nl/actueel"
+      affects: [docs/netherlands.md, TIMELINE.md]
+      notes: >-
+        Only items on the Cyberbeveiligingswet: registration figures, the reporting desk, guidance. Security advisories are noise. Detection per link.
+    T1-12:
+      tier: T1
+      kind: institutional
+      label: "RDI — Cyberbeveiligingswet page"
+      url: "https://www.rdi.nl/onderwerpen/digitale-weerbaarheid/cyberbeveiligingswet"
+      affects: [docs/netherlands.md, docs/provisions/supervision-penalties.md, TIMELINE.md]
+      notes: >-
+        The supervisor for digital sectors, energy and government. Detection per link and on the list of subjects. A fine, a supervision plan or new guidance is a hit.
+    # --- Tier 2: stakeholder / analysis -------------------------------------
+    T2-01:
+      tier: T2
+      kind: stakeholder
+      label: "digitaleoverheid.nl — news"
+      url: "https://www.digitaleoverheid.nl/nieuws/"
+      affects: [docs/netherlands.md, TIMELINE.md]
+      notes: >-
+        Only items on the Cyberbeveiligingswet or NIS2. Confirm on a Tier 1 source.
+    T2-02:
+      tier: T2
+      kind: stakeholder
+      label: "Eunews — search on NIS2"
+      url: "https://www.eunews.it/en/?s=NIS2"
+      affects: [docs/stakeholders.md, docs/fault-lines.md]
+      notes: >-
+        Press. A lead, never a source for a legal claim: check it in the primary document.

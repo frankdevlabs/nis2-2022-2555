@@ -1,0 +1,313 @@
+# Document register — the SINGLE source of truth for every official document on the file.
+# sources/README.md is its *rendered* table (edit this YAML, then mirror the table; never the table alone).
+#
+# Field reference:
+#   id            stable institutional id (COM-…, ST-…, WK-…, CM-…, OEIL-…, EESC-…)
+#   title         quoted descriptive title
+#   body          institution: Commission | Council | Parliament | EESC | CoR | <Member State> | …
+#   date          ISO YYYY-MM-DD
+#   limite        bool — true for Council LIMITE documents
+#   url           authoritative URL (also: celex)
+#   mirror        public copy when the authoritative URL is restricted (LIMITE)
+#   register      Council register reference
+#   national_parliament  national-parliament record hosting a LIMITE text
+#   local / local_cover / local_annex / local_init / local_add1…  committed file path(s)
+#   access        omit = fully public; else cite-only | screenshot-only | not-public |
+#                 public-released | public-via-register | public-via-journalist | public-via-national-parliament
+#   lead_source   (`>-` block, optional) credit the lead that surfaced the document when it reached the
+#                 repo via something other than its own institutional feed (e.g. a T3 Bluesky tip): who/what
+#                 flagged it, the watchlist code, the tip URL + date, one clause on why it counts as the lead
+#   leading_service / mandatory_consultees / notes   prose context (notes is a `>-` block)
+
+documents:
+  # --- The directive ---
+  - id: DIR-2022-2555
+    title: "Directive (EU) 2022/2555 — NIS2 directive"
+    body: Parliament and Council
+    date: 2022-12-14
+    limite: false
+    url: http://data.europa.eu/eli/dir/2022/2555/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555
+    local: sources/adopted/DIR-2022-2555_nis2-directive_2022-12-14.pdf
+    notes: >-
+      OJ L 333, 27 December 2022, p. 80. 46 articles, 144 recitals, 3 annexes. In force 16 January 2023; transposition due 17 October 2024. Text per subject in extracts/adopted/.
+  - id: COR-2023-90206
+    title: "Corrigendum to Directive (EU) 2022/2555 — Article 19(1)"
+    body: Parliament and Council
+    date: 2023-12-22
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022L2555R(04)
+    local: sources/adopted/COR-2023-90206_art19_2023-12-22.pdf
+    notes: >-
+      The only one of nine corrigenda that changes the English text. List in extracts/adopted/DIR-2022-2555_corrigenda.md.
+  # --- Implementing act and draft ---
+  - id: IR-2024-2690
+    title: "Implementing Regulation (EU) 2024/2690 — security measures and significant incidents for digital providers"
+    body: Commission
+    date: 2024-10-17
+    limite: false
+    url: http://data.europa.eu/eli/reg_impl/2024/2690/oj
+    celex: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2690
+    local: sources/implementation/IR-2024-2690_risk-measures-significant-incidents_2024-10-17.pdf
+  - id: IR-DRAFT-2026
+    title: "Draft implementing regulation — common forms for incident reports, with annexes (Ares(2026)10961481)"
+    body: Commission
+    date: 2026-11-24
+    limite: false
+    url: https://ec.europa.eu/info/law/better-regulation/have-your-say/initiatives/19595-Cybersecurity-common-incident-reporting-templates-under-the-NIS2-Directive_en
+    local: sources/commission/IR-DRAFT-2026_incident-templates_2026-11-24.pdf
+    local_annex: sources/commission/IR-DRAFT-2026_incident-templates-annexes_2026-11-24.pdf
+    notes: >-
+      Initiative 19595. Feedback closed on 22 December 2026 with 95 responses. Not adopted on 31 December 2026.
+  # --- Guidelines and recommendations ---
+  - id: XC-2023-0914
+    title: "Commission guidelines on Article 3(4) — information for the national list"
+    body: Commission
+    date: 2023-09-14
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023XC0914(01)
+  - id: XC-2023-0918
+    title: "Commission guidelines on Article 4(1) and (2) — relation to sector laws"
+    body: Commission
+    date: 2023-09-18
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023XC0918(01)
+  - id: REC-2024-1101
+    title: "Recommendation (EU) 2024/1101 — roadmap for quantum-safe cryptography"
+    body: Commission
+    date: 2024-04-11
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024H1101
+  - id: ENISA-TIG-2025
+    title: "ENISA technical implementation guidance on security measures, version 1.0"
+    body: ENISA
+    date: 2025-06-26
+    limite: false
+    url: https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf
+  # --- The amendment, 2026/0012 (COD) ---
+  - id: COM-2026-13
+    title: "COM(2026) 13 — proposal to amend NIS2, with annex"
+    body: Commission
+    date: 2026-01-20
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026PC0013
+    local: sources/commission/COM-2026-13_nis2-amendments_2026-01-20.pdf
+    local_annex: sources/commission/COM-2026-13_annex_2026-01-20.pdf
+    notes: >-
+      Council copy, ST 5627/26 and ADD 1.
+  - id: ST-9399-2026
+    title: "ST 9399/26 — progress report of the presidency on the amendment"
+    body: Council
+    date: 2026-05-22
+    limite: true
+    url: https://data.consilium.europa.eu/doc/document/ST-9399-2026-INIT/en/pdf
+    local: sources/council/ST-9399-2026_progress-report_2026-05-22.pdf
+    access: public-via-register
+    notes: >-
+      Marked LIMITE on the cover; served publicly by the Council register.
+  - id: ST-16109-2026
+    title: "ST 16109/26 — agenda of the Telecom Council of 1 December 2026"
+    body: Council
+    date: 2026-11-27
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-16109-2026-INIT/en/pdf
+    notes: >-
+      Point 9(b)(i): information from the presidency on 2026/0011 and 2026/0012. Draft minutes: ST 17078/26.
+  - id: PE792.221
+    title: "PE792.221 — ITRE draft report on 2026/0012"
+    body: Parliament
+    date: 2026-09-22
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/ITRE-PR-792221_EN.pdf
+    local: sources/parliament/PE792.221_itre-draft-report_2026-09-22.pdf
+    notes: >-
+      Rapporteur Markéta Gregorová. Amendments 1 to 33.
+  - id: PE796.471
+    title: "PE796.471 — ITRE amendments 34 to 170 on 2026/0012"
+    body: Parliament
+    date: 2026-10-13
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/ITRE-AM-796471_EN.pdf
+    local: sources/parliament/PE796.471_itre-amendments-34-170_2026-10-13.pdf
+  - id: PE797.654
+    title: "PE797.654 — IMCO opinion on 2026/0012"
+    body: Parliament
+    date: 2026-11-16
+    limite: false
+    url: https://www.europarl.europa.eu/doceo/document/IMCO-AD-797654_EN.pdf
+    local: sources/parliament/PE797.654_imco-opinion_2026-11-16.pdf
+    notes: >-
+      Rapporteur Henrik Dahl. Adopted on 10 November 2026.
+  - id: CES0075-2026
+    title: "EESC opinion on 2026/0012"
+    body: EESC
+    date: 2026-04-29
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)
+  - id: FR-SENATE-2026
+    title: "Reasoned opinion of the French Senate on 2026/0012"
+    body: France
+    date: 2026-06-01
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)
+  - id: CDR0983-2026
+    title: "Opinion of the Committee of the Regions on 2026/0012"
+    body: CoR
+    date: 2026-10-13
+    limite: false
+    url: https://oeil.europarl.europa.eu/oeil/en/procedure-file?reference=2026/0012(COD)
+  # --- Digital omnibus, 2025/0360 (COD): only Article 6 ---
+  - id: COM-2025-837
+    title: "COM(2025) 837 — digital omnibus"
+    body: Commission
+    date: 2025-11-19
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52025PC0837
+    notes: >-
+      Followed in the digital-omnibus-2025-0360 tracker. Here only Article 6.
+  - id: ST-14756-2026
+    title: "ST 14756/26 — Council mandate on the digital omnibus"
+    body: Council
+    date: 2026-10-21
+    limite: false
+    url: https://data.consilium.europa.eu/doc/document/ST-14756-2026-INIT/en/pdf
+    notes: >-
+      Followed in the digital-omnibus-2025-0360 tracker. Here only Article 6. Not a text on 2026/0012.
+  # --- Infringement and court ---
+  - id: IP-26-1499
+    title: "IP/26/1499 — referral of Ireland, Spain, France and the Netherlands to the Court"
+    body: Commission
+    date: 2026-07-08
+    limite: false
+    url: https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1499
+  - id: C-1080-26
+    title: "Case C-1080/26 Commission v Spain — action for missing transposition"
+    body: Court of Justice
+    date: 2026-10-01
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN1080
+    local: sources/court/C-1080-26_commission-v-spain_2026-10-01.pdf
+  - id: C-1089-26
+    title: "Case C-1089/26 Commission v France — action for missing transposition"
+    body: Court of Justice
+    date: 2026-10-01
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN1089
+    local: sources/court/C-1089-26_commission-v-france_2026-10-01.pdf
+  - id: C-1076-26
+    title: "Case C-1076/26 Commission v Ireland — action for missing transposition"
+    body: Court of Justice
+    date: 2026-10-02
+    limite: false
+    url: https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62026CN1076
+    local: sources/court/C-1076-26_commission-v-ireland_2026-10-02.pdf
+  # --- Netherlands ---
+  - id: STB-2026-187
+    title: "Cyberbeveiligingswet (Act of 8 July 2026)"
+    body: Netherlands
+    date: 2026-07-10
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2026-187.html
+    local: sources/member-states/STB-2026-187_cyberbeveiligingswet_2026-07-10.pdf
+  - id: STB-2026-189
+    title: "Cyberbeveiligingsbesluit (decree)"
+    body: Netherlands
+    date: 2026-07-10
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stb-2026-189.html
+    local: sources/member-states/STB-2026-189_cyberbeveiligingsbesluit_2026-07-10.pdf
+  - id: STCRT-2026-24093
+    title: "Ministerial rules: infrastructure and water"
+    body: Netherlands
+    date: 2026-07-13
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-24093.html
+    local: sources/member-states/STCRT-2026-24093_regeling-ienw_2026-07-13.pdf
+  - id: STCRT-2026-22078
+    title: "Ministerial rules: energy"
+    body: Netherlands
+    date: 2026-07-15
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-22078.html
+    local: sources/member-states/STCRT-2026-22078_regeling-energie_2026-07-15.pdf
+  - id: STCRT-2026-26250
+    title: "Table: how the directive is implemented"
+    body: Netherlands
+    date: 2026-07-16
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-26250.html
+    local: sources/member-states/STCRT-2026-26250_transponeringstabel_2026-07-16.pdf
+  - id: STCRT-2026-25627
+    title: "Ministerial rules: Economic Affairs"
+    body: Netherlands
+    date: 2026-07-21
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-25627.html
+    local: sources/member-states/STCRT-2026-25627_regeling-cyberbeveiliging-ezk_2026-07-21.pdf
+  - id: STCRT-2026-26021
+    title: "Requirements for incident response teams"
+    body: Netherlands
+    date: 2026-07-21
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-26021.html
+    local: sources/member-states/STCRT-2026-26021_regeling-csirts_2026-07-21.pdf
+  - id: STCRT-2026-25478
+    title: "Ministerial rules: food"
+    body: Netherlands
+    date: 2026-07-23
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-25478.html
+    local: sources/member-states/STCRT-2026-25478_regeling-lvvn_2026-07-23.pdf
+  - id: STCRT-2026-27679
+    title: "Ministerial rules: government"
+    body: Netherlands
+    date: 2026-08-05
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-27679.html
+    local: sources/member-states/STCRT-2026-27679_regeling-overheid_2026-08-05.pdf
+  - id: STCRT-2026-28763
+    title: "Ministerial rules: health"
+    body: Netherlands
+    date: 2026-08-14
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-28763.html
+    local: sources/member-states/STCRT-2026-28763_cyberbeveiligingsregeling-zorg_2026-08-14.pdf
+  - id: STCRT-2026-35238
+    title: "Change of the rules for health: Z-CERT"
+    body: Netherlands
+    date: 2026-10-05
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-35238.html
+    local: sources/member-states/STCRT-2026-35238_wijziging-regeling-zorg_2026-10-05.pdf
+  - id: STCRT-2026-29204
+    title: "Exemption for special investigation services"
+    body: Netherlands
+    date: 2026-11-02
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-29204.html
+    local: sources/member-states/STCRT-2026-29204_ontheffing-overheid_2026-11-02.pdf
+  - id: STCRT-2026-46382
+    title: "Cooperation protocol of the supervisors"
+    body: Netherlands
+    date: 2026-12-24
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/stcrt-2026-46382.html
+    local: sources/member-states/STCRT-2026-46382_samenwerkingsprotocol_2026-12-24.pdf
+  - id: KST-1285696
+    title: "Letter to parliament: resilience in healthcare (27529, no. 382)"
+    body: Netherlands
+    date: 2026-11-27
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1285696.pdf
+  - id: KST-1286056
+    title: "Letter to parliament: SURFcert BV (37100, no. 1)"
+    body: Netherlands
+    date: 2026-12-11
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1286056.pdf
+  - id: KST-1287006
+    title: "Reply to the Senate on the bill for the Cyber Resilience Act (36875): one desk for all cyber reports"
+    body: Netherlands
+    date: 2026-12-22
+    limite: false
+    url: https://zoek.officielebekendmakingen.nl/kst-1287006.pdf
