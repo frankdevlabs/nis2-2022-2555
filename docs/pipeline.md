@@ -11,6 +11,7 @@ Everything that fills in [Directive (EU) 2022/2555](http://data.europa.eu/eli/di
 | [Consultation closed, final text awaited](#awaited) | 1 | Forms for incident reports |
 | [Implementing acts, final](#final) | 1 | Security measures and thresholds for digital providers |
 | [Guidelines and recommendations](#guidelines) | 4 | Relation to sector laws, registration, cryptography, technical guidance |
+| [Reports on the state of cybersecurity](#reports) | 1 | Second biennial ENISA report (10 November 2026) |
 | [Changes by other acts](#next-amendment) | 2 | NIS2 amendment; digital omnibus |
 | [Court actions](#court) | 3 | Ireland, Spain, France |
 | [Planned](#planned) | 1 | Review due by 17 October 2027 |
@@ -56,6 +57,18 @@ Not binding.
 | [Commission guidelines](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023XC0914(01)) | [Article 3(4)](../extracts/adopted/DIR-2022-2555_general-provisions-art1-6.md#article-3-4) | 14 September 2023 | Information for the national list |
 | [Recommendation (EU) 2024/1101](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024H1101) | — | 11 April 2024 | Move to cryptography that withstands quantum computers |
 | [ENISA guidance, version 1.0](https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf) | — | June 2025 | How to carry out 2024/2690 |
+
+<a id="reports"></a>
+## Reports on the state of cybersecurity (Article 18)
+
+Biennial, adopted by ENISA with the Commission and the Cooperation Group — [Article 18(1)](../extracts/adopted/DIR-2022-2555_eu-cooperation-art14-19.md#article-18-1). Register-only; no text version.
+
+| Edition | Date | Link |
+|---|---|---|
+| First | 2024 | — |
+| Second | 10 November 2026 | [ENISA](https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union) |
+
+Next edition due 2028.
 
 <a id="next-amendment"></a>
 ## Changes by other acts

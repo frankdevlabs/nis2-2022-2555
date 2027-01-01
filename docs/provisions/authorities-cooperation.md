@@ -47,5 +47,6 @@ In force. The changes are proposals.
 
 ## History
 
+- **2026-11-10:** ENISA, with the Commission and the Cooperation Group, publishes the second biennial [report on the state of cybersecurity in the Union](https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union) under [Article 18(1)](../../extracts/adopted/DIR-2022-2555_eu-cooperation-art14-19.md#article-18-1).
 - **2025-01-17:** deadline for the method of the peer reviews. The English text was corrected on this point — [corrigenda](../../extracts/adopted/DIR-2022-2555_corrigenda.md).
 - **2024-10-18:** the Cooperation Group continues under NIS2.

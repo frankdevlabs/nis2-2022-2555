@@ -46,7 +46,7 @@ NIS2 is **in force** and national rules had to apply from **18 October 2024**; i
 
 ### Cooperation Group and ENISA — guidance
 - **Stage:** Guidance on the implementing act is published; the forms for incident reports are now with the Commission.
-- **Latest act:** ENISA technical guidance, version 1.0 (June 2025) — [document](https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf).
+- **Latest act:** Second biennial [report on the state of cybersecurity in the Union](https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union) (Article 18, 10 November 2026); technical guidance v1.0 (June 2025) — [pipeline](docs/pipeline.md#guidelines).
 - **Owner:** Member States together, the Commission and ENISA ([Article 14](extracts/adopted/DIR-2022-2555_eu-cooperation-art14-19.md#article-14)).
 - **Position:** One set of forms in every country — [draft](docs/provisions/incident-reporting.md#templates).
 - **Next:** No dates.

@@ -29,6 +29,7 @@
 | `XC-2023-0918` | Commission guidelines on Article 4(1) and (2) — relation to sector laws | 2023-09-18 | — | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52023XC0918(01)) |
 | `REC-2024-1101` | Recommendation (EU) 2024/1101 — roadmap for quantum-safe cryptography | 2024-04-11 | — | [EUR-Lex](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024H1101) |
 | `ENISA-TIG-2025` | ENISA technical implementation guidance on security measures, version 1.0 | 2025-06-26 | — | [ENISA](https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf) |
+| `ENISA-SOTU-2026` | 2026 Report on the State of Cybersecurity in the Union (Article 18) | 2026-11-10 | — | [ENISA](https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union) |
 
 ## The amendment, 2026/0012 (COD)
 

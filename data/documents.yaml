@@ -84,6 +84,14 @@ documents:
     date: 2025-06-26
     limite: false
     url: https://www.enisa.europa.eu/sites/default/files/2025-06/ENISA_Technical_implementation_guidance_on_cybersecurity_risk_management_measures_version_1.0.pdf
+  - id: ENISA-SOTU-2026
+    title: "2026 Report on the State of Cybersecurity in the Union (Article 18)"
+    body: ENISA
+    date: 2026-11-10
+    limite: false
+    url: https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union
+    notes: >-
+      Second, biennial edition of the Article 18(1) report, adopted by ENISA in cooperation with the Commission and the NIS Cooperation Group. First edition 2024. Register-only (no text version).
   # --- The amendment, 2026/0012 (COD) ---
   - id: COM-2026-13
     title: "COM(2026) 13 — proposal to amend NIS2, with annex"
