@@ -64,6 +64,7 @@ Every dated event with a source. The current state is in [`STATUS.md`](STATUS.md
 | 2026-10-21 | Council mandate on the digital omnibus: national entry points | [text](extracts/proposals/ST-14756-2026_omnibus-art6.md) |
 | 2026-11-02 | Exemption for four Dutch special investigation services published | [Staatscourant](https://zoek.officielebekendmakingen.nl/stcrt-2026-29204.html) |
 | 2026-11-10 | IMCO adopts its opinion on the amendment | [text](extracts/parliament/IMCO-AD-797654_committee-opinion.md) |
+| 2026-11-10 | ENISA, with the Commission and the Cooperation Group, publishes the second biennial report on the state of cybersecurity in the Union (Article 18) | [ENISA](https://www.enisa.europa.eu/publications/2026-report-on-the-state-of-cybersecurity-in-the-union) |
 | 2026-11-24 | **Commission publishes draft forms for incident reports** | [text](extracts/implementation/IR-DRAFT-2026_incident-templates_draft.md) |
 | 2026-11-27 | Dutch letter on the act in healthcare | [letter](https://zoek.officielebekendmakingen.nl/kst-1285696.pdf) |
 | 2026-12-01 | Telecom Council: information on the amendment, no decision | [agenda](https://data.consilium.europa.eu/doc/document/ST-16109-2026-INIT/en/pdf) |
